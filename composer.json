@@ -1,5 +1,6 @@
 {
 	"name": "zumba/zumba-coding-standards",
+	"type": "phpcodesniffer-standard",
 	"description": "Zumba coding standards",
 	"keywords": ["zumba", "standards", "codesniffer"],
 	"homepage": "http://engineering.zumba.com",

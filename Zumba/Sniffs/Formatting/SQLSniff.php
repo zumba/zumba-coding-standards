@@ -1,6 +1,6 @@
 <?php
 /**
- * Zumba_Sniffs_Formatting_SQLSniff.
+ * Zumba\Sniffs\Formatting\SQLSniff.
  *
  * PHP version 5
  *
@@ -8,16 +8,18 @@
  * @package   PHP_CodeSniffer
  */
 
+namespace Zumba\Sniffs\Formatting;
+
 use PHP_CodeSniffer\Files\File;
 use PHP_CodeSniffer\Sniffs\Sniff;
 
 /**
- * Zumba_Sniffs_Formatting_SQLSniff.
+ * Zumba\Sniffs\Formatting\SQLSniff.
  *
  * @category  PHP
  * @package   PHP_CodeSniffer
  */
-class Zumba_Sniffs_Formatting_SQLSniff implements Sniff
+class SQLSniff implements Sniff
 {
 
     /**

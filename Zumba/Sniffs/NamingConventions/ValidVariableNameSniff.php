@@ -1,6 +1,6 @@
 <?php
 /**
- * Zumba_Sniffs_NamingConventions_ValidVariableNameSniff.
+ * Zumba\Sniffs\NamingConventions\ValidVariableNameSniff.
  *
  * PHP version 5
  *
@@ -8,18 +8,20 @@
  * @package   PHP_CodeSniffer
  */
 
+namespace Zumba\Sniffs\NamingConventions;
+
 use PHP_CodeSniffer\Files\File;
-use PHP_CodeSniffer\Standards\PEAR\Sniffs\NamingConventions\ValidVariableNameSniff;
+use PHP_CodeSniffer\Standards\PEAR\Sniffs\NamingConventions\ValidVariableNameSniff as PEARValidVariableNameSniff;
 
 /**
- * Zumba_Sniffs_NamingConventions_ValidVariableNameSniff.
+ * Zumba\Sniffs\NamingConventions\ValidVariableNameSniff.
  *
  * Checks the naming of member variables.
  *
  * @category  PHP
  * @package   PHP_CodeSniffer
  */
-class Zumba_Sniffs_NamingConventions_ValidVariableNameSniff extends ValidVariableNameSniff
+class ValidVariableNameSniff extends PEARValidVariableNameSniff
 {
 
     /**

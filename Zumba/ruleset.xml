@@ -31,7 +31,11 @@
 	<rule ref="Generic.Files.LineEndings"/>
 
 	<rule ref="Generic.Formatting.DisallowMultipleStatements"/>
-	<rule ref="Generic.Formatting.NoSpaceAfterCast"/>
+	<rule ref="Generic.Formatting.SpaceAfterCast">
+		<properties>
+			<property name="spacing" value="0"/>
+		</properties>
+	</rule>
 	<rule ref="Zumba.Formatting.SQL"/>
 
 	<rule ref="Squiz.Functions.FunctionDeclaration"/>

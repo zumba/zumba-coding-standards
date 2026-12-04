@@ -1,6 +1,6 @@
 <?php
 /**
- * Zumba_Sniffs_ControlStructures_MultiLineConditionSniff.
+ * Zumba\Sniffs\ControlStructures\MultiLineConditionSniff.
  *
  * PHP version 5
  *
@@ -8,19 +8,21 @@
  * @package   PHP_CodeSniffer
  */
 
+namespace Zumba\Sniffs\ControlStructures;
+
 use PHP_CodeSniffer\Files\File;
 use PHP_CodeSniffer\Sniffs\Sniff;
 use PHP_CodeSniffer\Util\Tokens;
 
 /**
- * Zumba_Sniffs_ControlStructures_MultiLineConditionSniff.
+ * Zumba\Sniffs\ControlStructures\MultiLineConditionSniff.
  *
  * Ensure multi-line IF conditions are defined correctly.
  *
  * @category  PHP
  * @package   PHP_CodeSniffer
  */
-class Zumba_Sniffs_ControlStructures_MultiLineConditionSniff implements Sniff
+class MultiLineConditionSniff implements Sniff
 {
 
 

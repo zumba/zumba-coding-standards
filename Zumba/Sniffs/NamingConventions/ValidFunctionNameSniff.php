@@ -1,6 +1,6 @@
 <?php
 /**
- * Zumba_Sniffs_NamingConventions_ValidFunctionNameSniff.
+ * Zumba\Sniffs\NamingConventions\ValidFunctionNameSniff.
  *
  * PHP version 5
  *
@@ -8,12 +8,14 @@
  * @package   PHP_CodeSniffer
  */
 
-use PHP_CodeSniffer\Standards\PEAR\Sniffs\NamingConventions\ValidFunctionNameSniff;
+namespace Zumba\Sniffs\NamingConventions;
+
+use PHP_CodeSniffer\Standards\PEAR\Sniffs\NamingConventions\ValidFunctionNameSniff as PEARValidFunctionNameSniff;
 use PHP_CodeSniffer\Files\File;
 use PHP_CodeSniffer\Util\Common;
 
 /**
- * Zumba_Sniffs_NamingConventions_ValidFunctionNameSniff.
+ * Zumba\Sniffs\NamingConventions\ValidFunctionNameSniff.
  *
  * Ensures method names are correct depending on whether they are public
  * or private, and that functions are named correctly.
@@ -21,7 +23,7 @@ use PHP_CodeSniffer\Util\Common;
  * @category  PHP
  * @package   PHP_CodeSniffer
  */
-class Zumba_Sniffs_NamingConventions_ValidFunctionNameSniff extends ValidFunctionNameSniff
+class ValidFunctionNameSniff extends PEARValidFunctionNameSniff
 {
 
     /**
